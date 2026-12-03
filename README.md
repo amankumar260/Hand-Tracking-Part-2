@@ -1,4 +1,4 @@
-✋ Hand Tracking – Part 2
+Hand Tracking – Part 2
 
 An advanced real-time Hand Tracking project built using HTML, CSS, JavaScript, and MediaPipe Hands. This project uses webcam-based hand detection to create interactive visual effects and animations through hand gestures.
 
@@ -37,7 +37,7 @@ How to Run the Project
 
 Note: Camera access requires HTTPS or localhost in supported browsers.
 
-🎮 Gesture Controls
+Gesture Controls
 
 | Hand Gesture | Action |
 |---|---|
